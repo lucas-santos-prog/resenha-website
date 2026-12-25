@@ -60,20 +60,20 @@ export default function Footer() {
             </h4>
             <div className="space-y-3">
               <a
-                href="mailto:contato@interdelvalle.com"
+                href="mailto:resenhafutebolclube2027@gmail.com"
                 className="flex items-center gap-3 text-gray-light/50 hover:text-orange transition-colors text-sm"
               >
                 <Mail size={16} />
-                contato@resenhafc.com
+                resenhafutebolclube2027@gmail.com
               </a>
               <a
-                href="https://instagram.com/interdelvalle"
+                href="https://www.instagram.com/resenhaoficalfc"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-gray-light/50 hover:text-orange transition-colors text-sm"
               >
                 <User size={16} />
-                @resenhafc
+                @resenhaoficalfc
               </a>
               <div className="flex items-center gap-3 text-gray-light/50 text-sm">
                 <MapPin size={16} />
@@ -92,7 +92,7 @@ export default function Footer() {
           <p className="text-gray-light/30 text-xs font-mono">
             Desenvolvido Por{" "}
             <Link
-              href="https://inove.com.br"
+              href="https://www.i9websites.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="text-orange hover:underline capitalize"
