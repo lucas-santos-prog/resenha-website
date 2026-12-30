@@ -40,7 +40,10 @@ function Logo() {
   );
 }
 
+const whatsappUrlMessage = `Olá! Vim pelo website.\n\nGostaria de participar de uma resenha! \nComo faço?`;
+
 export default function Header() {
+  const whatsappUrl = `https://wa.me/5511939420626?text=${encodeURIComponent(whatsappUrlMessage)}`;
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -89,7 +92,7 @@ export default function Header() {
               </Link>
             ))}
 
-            {isAdmin && (
+            {/* {isAdmin && (
               <Link
                 href="/admin"
                 className={`px-4 py-2 font-heading text-sm tracking-widest uppercase transition-all duration-300 relative group flex items-center gap-1.5 ${
@@ -104,7 +107,7 @@ export default function Header() {
                   className={`absolute bottom-0 left-1/2 -translate-x-1/2 h-0.5 bg-orange transition-all duration-300 ${pathname === "/admin" ? "w-full" : "w-0 group-hover:w-full"}`}
                 />
               </Link>
-            )}
+            )} */}
           </div>
 
           {/* Mobile Toggle */}
@@ -140,7 +143,7 @@ export default function Header() {
                   {link.label}
                 </Link>
               ))}
-              {isAdmin && (
+              {/* {isAdmin && (
                 <Link
                   href="/admin"
                   className={`flex items-center gap-2 px-4 py-3 font-heading text-base tracking-widest uppercase transition-all ${
@@ -151,9 +154,11 @@ export default function Header() {
                 >
                   <Settings size={14} /> Admin
                 </Link>
-              )}
+              )} */}
               <Link
-                href="/calendario#participar"
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="block mt-4 px-4 py-3 bg-orange text-navy font-heading text-base font-bold tracking-widest uppercase text-center rounded-sm"
               >
                 Quero Participar
